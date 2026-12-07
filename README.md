@@ -9,6 +9,8 @@
 ![Deps: stdlib only](https://img.shields.io/badge/deps-stdlib%20only-brightgreen)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+![crm-effect-dag terminal walkthrough](assets/demo.gif)
+
 ## Why standard approaches break
 
 Multi-object CRM workflows write parent and child records across separate API calls where retries, schema differences, and concurrent workers silently corrupt customer data.
